@@ -63,6 +63,17 @@ the hero slide, and no link between the order and the visitor's earlier visits. 
 cookie is still removed, so it can't be applied to a later order. An affiliate coupon used on the
 order still earns its commission, because that comes from the coupon, not from tracking.
 
+**Your own team's visits.** With SyteOps Leads on, visits that SyteOps' **Internal traffic** settings
+mark as your own are not recorded: no visit, visitor cookie, impression or click. Visitors see
+exactly the same page. For this, mark team browsers with SyteOps' internal cookie; being signed in
+alone is not always detected there.
+
+At checkout the rule is narrower, so that a customer who was sent a review link still counts: the
+internal cookie or link alone changes nothing there. A checkout recognized by signed-in staff, the
+internal request header or your site's own rules gets no "via Hero" credit and, when it is the
+buyer's own order, no visit history. An order your team places for a customer keeps the customer's
+history and leaves out the team member's browser. A coupon's affiliate commission still accrues.
+
 ## The license consent record
 
 When you agree to the terms as you activate your license, SyteHero sends a consent record to the
