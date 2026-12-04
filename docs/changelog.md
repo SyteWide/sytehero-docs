@@ -10,6 +10,13 @@ Uses [Keep a Changelog](https://keepachangelog.com/) format with **Added** / **C
 
 ---
 
+## v1.0.200 — 2026-12-04
+
+### Fixed
+- **SyteHero no longer records your own team's visits when SyteOps Leads marks them as internal traffic: no visit or visitor cookie, no impression or click. Checkouts by your signed-in team get no "via Hero" credit or visit history, while orders your team places for a customer keep the customer's history. Visitors see no difference.** To cover visit, impression and click tracking, mark team browsers with SyteOps' internal cookie.
+
+---
+
 ## v1.0.199 — 2026-11-16
 
 ### Added
