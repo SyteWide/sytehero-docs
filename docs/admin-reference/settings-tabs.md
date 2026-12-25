@@ -83,7 +83,7 @@ A collapsible **Troubleshooting** dropdown appears on every tab and contains:
 - **Purge Admin CSS/JS** — clears cached admin stylesheets and scripts
 - **Clear Plugin Update Cache** — forces a fresh check for plugin updates
 - **Refresh WooCommerce & Page Inventory Cache** — rebuilds the product and page search caches
-- **Purge Rotation Cache** — removes the current rotation cache so slides are reassembled on the next page load
+- **Purge Rotation Cache** — removes the current rotation cache so slides are reassembled on the next page load, and clears leftover slide settings from products that are no longer featured (hero text is kept)
 
 Each form saves and returns you to the same tab.
 

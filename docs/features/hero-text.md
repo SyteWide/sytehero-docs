@@ -28,7 +28,7 @@ Every text element offers the following options:
 
 ### Master Show/Hide Toggle
 
-A global toggle that controls whether the element is displayed at all. When set to **OFF**, the element is hidden on every slide, regardless of any per-product overrides.
+A global toggle that controls whether the element is displayed at all. When set to **OFF**, the element is hidden on every slide, regardless of any per-product overrides, and of the `show_text_area_1`, `show_text_area_2` and `show_cta_button` shortcode attributes. **OFF does not hide Custom Heroes text:** each Custom Hero has its own text fields, and what you type there still shows.
 
 ### Default Text
 
@@ -62,6 +62,12 @@ You can override the default text on a product-by-product basis. There are two w
 
 1. **Product Editor:** Edit a product and use the SyteHero metabox to enter custom text for Text Area 1, Text Area 2, and the CTA.
 2. **Heroes Tab Inline Editor:** Go to **SyteHero > Heroes** and edit the text fields directly in each product's row.
+
+You can enter a product's hero text in the **Product Editor** before the product is featured, so it is ready when the slide goes live. The Heroes tab lists featured products only. Text you have typed is kept when you switch a field to **Use Default** or **Hide**; it is shown again when you switch back to **Custom Text**.
+
+A Tablet or Mobile view copies Desktop on a save only while it has no hero text settings of its own; once it has any, open Desktop and use **Push View** to copy it again.
+
+A field switched off for the whole site is left out of the product screen and the Heroes tab's product rows. What the product stored for it is kept.
 
 When a per-product override is set, it takes priority over the default text and random lines fallback for that product's slide.
 
