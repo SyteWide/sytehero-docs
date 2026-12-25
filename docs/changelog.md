@@ -10,6 +10,41 @@ Uses [Keep a Changelog](https://keepachangelog.com/) format with **Added** / **C
 
 ---
 
+## v1.0.204 — 2026-12-25
+
+### Changed
+- **A hero text field switched off for the whole site is now hidden on every featured, page, category, custom-link, extra and fallback slide.** Switching a field off does not hide Custom Heroes text: each Custom Hero has its own text fields, and what you typed there still shows. Before, a product or slide set to Custom Text, or a shortcode with show_text_area_1="1" (or the matching attribute for the other fields), still showed the switched-off field. **Text that shows on your live pages today will disappear if its field is switched off.** To keep showing it, switch the field back on. Nothing stored is deleted.
+
+### Fixed
+- **The slider's sizing script no longer breaks with a JavaScript error on WordPress block themes, or in the SyteHero Slider block.**
+- **Saving hero text through the REST API no longer stops with an error part way through, and only changes what you send.**
+
+---
+
+## v1.0.203 — 2026-12-25
+
+### Fixed
+- **A hero text field switched off for the whole site keeps each product's stored text and settings when you update the product or use Save Hero Text on the Heroes tab.**
+
+---
+
+## v1.0.202 — 2026-12-25
+
+### Fixed
+- **Text you typed in a hero text field is now kept when you set the field to Use Default or Hide and update the product, and AI Copy's Insert switches the field to Custom Text so the inserted line is used. Tablet and Mobile settings you changed are no longer overwritten by Desktop on the next save.**
+
+### Changed
+- **A Tablet or Mobile view copies Desktop on a save only while it has no hero text settings of its own. Once you set anything there (a field's mode or text, a margin, glow on, or the button opening in a new tab), or Desktop's settings have been copied to it, later Desktop changes no longer overwrite it. Use Push View to copy Desktop again.**
+
+---
+
+## v1.0.201 — 2026-12-25
+
+### Fixed
+- **You can now write a product's hero text before you feature it. In the product editor the hero text fields stay editable, and updating a product that is not featured no longer erases the custom text saved for it, and Purge Rotation Cache keeps that text too.**
+
+---
+
 ## v1.0.200 — 2026-12-04
 
 ### Fixed

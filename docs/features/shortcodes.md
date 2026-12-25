@@ -109,6 +109,8 @@ These attributes are available for more granular control. Most users won't need 
 | `show_text_area_2` | Show or hide Text Area 2. `1` = show, `0` = hide. | From Settings |
 | `show_cta_button` | Show or hide the CTA button. `1` = show, `0` = hide. | From Settings |
 
+A field switched off for the whole site stays hidden: `1` does not bring it back.
+
 ### Static Text Overrides
 
 | Attribute | Description | Default |
